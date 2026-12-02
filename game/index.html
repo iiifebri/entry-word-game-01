@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INKWELL — a word game where every letter spends ink</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #F7F1E3; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #game { display: block; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  #status { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
